@@ -1,0 +1,12 @@
+'''WAP to test a whether a number is divisible by 3 or 5 or both.'''
+
+num=int(input("enter the number: "))
+if num%5==0 and num%3==0:
+    print(f"{num} is divisible by both 3 and 5")
+elif num%3==0:
+    print(f"{num} is divisible by both 3")
+elif num%5==0:
+    print(f"{num} is divisible by 5")
+else:
+    print(f"{num} is not divisible by both 3 or 5")
+    
